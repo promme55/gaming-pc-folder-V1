@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gaming PC Builder</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<div class="container">
+
+    <header>
+
+        <h1>🖥 Gaming PC Builder</h1>
+
+        <p>Find the perfect gaming PC based on your budget and needs.</p>
+
+    </header>
+
+    <div class="builder">
+
+        <div class="input-group">
+
+            <label>Budget</label>
+
+            <select id="budget">
+
+                <option value="500">$500</option>
+
+                <option value="1000">$1000</option>
+
+                <option value="1500">$1500</option>
+
+                <option value="2000">$2000+</option>
+
+            </select>
+
+        </div>
+
+        <div class="input-group">
+
+            <label>Purpose</label>
+
+            <select id="purpose">
+
+                <option value="gaming">Gaming</option>
+
+                <option value="streaming">Gaming & Streaming</option>
+
+                <option value="school">School</option>
+
+                <option value="work">Work</option>
+
+            </select>
+
+        </div>
+
+        <div class="input-group">
+
+            <label>CPU Brand</label>
+
+            <select id="cpuBrand">
+
+                <option>AMD</option>
+
+                <option>Intel</option>
+
+            </select>
+
+        </div>
+
+        <div class="input-group">
+
+            <label>Case Color</label>
+
+            <select id="caseColor">
+
+                <option>Black</option>
+
+                <option>White</option>
+
+            </select>
+
+        </div>
+
+        <button onclick="recommendPC()">
+
+            🚀 Build My PC
+
+        </button>
+
+    </div>
+
+    <div id="result">
+
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
